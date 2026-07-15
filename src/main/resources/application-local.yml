@@ -1,0 +1,5 @@
+study:
+  message: from-application-local-yaml
+  feature:
+    enabled: true
+    mode: local

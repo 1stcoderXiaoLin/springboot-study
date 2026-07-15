@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: springboot-study
+  main:
+    banner-mode: "off"
+
+study:
+  message: from-application-yaml
+  timeout: 2s
+  feature:
+    enabled: false
+    mode: default
